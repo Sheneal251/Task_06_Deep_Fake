@@ -20,7 +20,7 @@
 
 ### Evidence Screenshot
 
-![Successful Edge TTS audio generation](artifacts/screenshots/attempt1_edge_tts_success.png)
+![Successful Edge TTS audio generation](attempt1_edge_tts_success.png)
 
 ### What Worked
 
@@ -40,7 +40,7 @@
 
 ### Evidence Screenshot
 
-![Edge TTS Attempt 1 successfully generated](artifacts/screenshots/attempt1_edge_tts_success.png)
+![Edge TTS Attempt 1 successfully generated](attempt1_edge_tts_success.png)
 
 ## Attempt 2: Synthetic Audio
 
@@ -77,7 +77,7 @@ The complete script is available in `source_script.txt`.
 
 ### Evidence Screenshot
 
-![Edge TTS Attempt 2 successfully generated](artifacts/screenshots/attempt2_edge_tts_success.png)
+![Edge TTS Attempt 2 successfully generated](attempt2_edge_tts_success.png)
 
 ## Overall Reflection
 
