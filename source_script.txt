@@ -1,0 +1,13 @@
+My research analyzed environmental and weather data across ten United States cities to understand how climate conditions influence heat-related health risk.
+
+Using Python, SQL, Excel, and Tableau, I cleaned and compared city-level weather observations and evaluated relationships between temperature, heat index, weather conditions, and the Heat Risk Score.
+
+The analysis showed that heat index was the strongest predictor of health risk. As temperatures increased from approximately 65 degrees Fahrenheit to 97 degrees Fahrenheit, the Heat Risk Score increased from about 8.5 to 11.5.
+
+Geographic differences were also visible. San Antonio and Houston experienced the highest overall risk levels, while New York City and Philadelphia showed comparatively lower levels. Weather conditions affected the results as well.
+
+ Rainy and partly cloudy periods produced an average Heat Risk Score of approximately 10.3, compared with about 8.7 during overcast conditions.
+
+These findings suggest that cities should not rely exclusively on temperature when planning heat-response programs. Humidity, changing weather conditions, and location-specific exposure patterns should also be considered when issuing alerts and directing public-health resources.
+
+This presentation was produced using synthetic media for educational and research purposes.
