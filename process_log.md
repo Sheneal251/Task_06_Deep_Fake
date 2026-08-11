@@ -18,10 +18,6 @@
 - Free-tier restrictions: Free to use without entering payment-card information; internet connection required
 
 
-### Evidence Screenshot
-
-![Successful Edge TTS audio generation](attempt1_edge_tts_success.png)
-
 ### What Worked
 
 -  The audio was generated successfully without requiring a paid subscription or payment card.
