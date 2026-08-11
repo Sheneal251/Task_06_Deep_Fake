@@ -36,7 +36,6 @@ This rigid, linear flow—moving methodically from scope to stack to findings to
 
 3. Wording and Tool-Listing Style
 The "Skill Stack" Drop: Listing "Python, SQL, Excel, and Tableau" in a single sentence without specifying the distinct phase where each tool was applied (e.g., SQL for querying, Python for modeling, Tableau for dashboarding) is a common AI trope when framing portfolio descriptions or presentation scripts.
-
 Balanced Transitions & Neutral Tone: Phrases such as "These findings suggest that...", "Geographic differences were also visible", and "affected the results as well" maintain a uniformly sanitized, non-conversational tone. Human speech scripts—even formal academic ones—typically contain more vocal variety, specific project context, or natural cadence shifts.
 
 4. Synthetic Data Nuance
